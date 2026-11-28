@@ -1,7 +1,8 @@
-var ogloszeniaNaglowek = '32 NIEDZIELA ZWYKŁA A. - 8.11.2026 R.';
+var ogloszeniaNaglowek = '1 NIEDZIELA ADWENTU B. - 29.11.2026 R.';
 var ogloszenia = [
-' 11.11. wypada Dzień Niepodległości. Msza o 11.00.. ',
-' Bóg zapłać za ofiary złożone przy wypominkach. Zostaną przeznaczone w części na fundusz remontowy. Bóg zapłać za ofiary na kwiaty do kościołą. ',
-' W przyszłą niedzielę ofiary na rzecz ubogich. ',
+' W TYM TYGODNIU ZACZYNAMY RORATY W PONIEDZIAŁEK I W ŚRODĘ O 18.00 ZAPRASZAM DZIECI, MŁODZIEŻ I DOROSŁYCH Z LAMPIONAMI. ',
+' W NASTĘPNĄ NIEDZLELĘ MSZA W INT. ŻYWEGO RÓŻAŃCA I PARAFIAN O 8.30, PO NIEJ ADORACJA EUCHARYSTYCZNA I ZMIANA TAJEMNIC. ',
+' DO 2.12. 26 DO 9.00 MOŻNA NA DUŻYM PARGINKU SKŁADAĆ SPRZĘTY RTV, AGD, KOM I KUCHENNE, JAK POMOC DLA NASZYCH MISJONARZY Z AMERYKI POŁUDNIOWEJ',
+' W ZAKRYSTII SĄ DO NABYCIA ŚWICE WIGILIJNE CARITAS -10 ZŁ ORAZ OPŁATKI NA STÓŁ WIGILIJNY - OFAIARY NA OPŁACENIE ENERGII W KOŚCIELE',
 
 ];
